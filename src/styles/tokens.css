@@ -1,0 +1,52 @@
+:root {
+  /* Core Surfaces */
+  --bg-canvas: #f7f9fc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eef2f7;
+  --bg-elevated: #ffffff;
+
+  /* Ink & Typography */
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #64748b;
+
+  /* Borders & Focus */
+  --border-default: #dbe3ee;
+  --border-strong: #94a3b8;
+  --focus-ring: #1d4ed8;
+
+  /* Brand & Accent */
+  --accent-primary: #1e40af;
+  --accent-primary-hover: #1e3a8a;
+  --accent-soft: #dbeafe;
+  --accent-ink: #1e3a8a;
+
+  /* Semantic Status */
+  --status-confirmed-bg: #ecfdf5;
+  --status-confirmed-border: #a7f3d0;
+  --status-confirmed-ink: #065f46;
+
+  --status-provisional-bg: #fffbeb;
+  --status-provisional-border: #fde68a;
+  --status-provisional-ink: #92400e;
+
+  --status-info-bg: #eff6ff;
+  --status-info-border: #bfdbfe;
+  --status-info-ink: #1e40af;
+
+  --status-danger-bg: #fef2f2;
+  --status-danger-border: #fecaca;
+  --status-danger-ink: #991b1b;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 140ms;
+  --duration-normal: 200ms;
+}
